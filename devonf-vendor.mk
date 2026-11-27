@@ -1267,6 +1267,7 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils.xml \
     manifest_cameraprovider.xml \
     manifest_hwcomposer.xml \
+    manifest_media_c2_V1_2_default.xml \
     SN1X0__RF-On.txt \
     bip_ap \
     ccci_fsd \
